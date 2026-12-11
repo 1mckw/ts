@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-10T11:36:59.002494+00:00",
+  "updated_at": "2026-12-11T04:50:43.456647+00:00",
   "symbols": {
     "taiex": "TWSE:IX0001",
     "tx": "TAIFEX:TXF1!"
   },
   "latest": {
-    "taiex": 38880.12,
-    "0050": 91.1,
-    "0050反": 11.27,
-    "tx": 39143.0,
-    "basis": 262.88
+    "taiex": 37099.53,
+    "0050": 86.8,
+    "0050反": 11.85,
+    "tx": 36811.0,
+    "basis": -288.53
   },
   "taiex": {
     "symbol": "TWSE:IX0001",
     "name": "TSEC CAPITALIZATION WEIGHTED STOCK INDEX",
-    "price": 38880.12,
-    "close": 38880.12,
+    "price": 37099.53,
+    "close": 37099.53,
     "lp": null,
     "change": null,
-    "change_pct": 0.6389,
-    "open": 39108.59,
-    "high": 39600.83,
-    "low": 38738.29,
+    "change_pct": -4.5797,
+    "open": 37758.85,
+    "high": 37758.85,
+    "low": 36743.82,
     "volume": null,
     "source": "TradingView",
     "display": "INDEX:TAIEX",
@@ -31,15 +31,15 @@
   "tx": {
     "symbol": "TAIFEX:TXF1!",
     "name": "TAIEX FUTURES",
-    "price": 39143.0,
-    "close": 39143.0,
+    "price": 36811.0,
+    "close": 36811.0,
     "lp": null,
     "change": null,
-    "change_pct": 0.4491,
+    "change_pct": -5.5353,
     "open": 39017.0,
-    "high": 39200.0,
-    "low": 38615.0,
-    "volume": 10043,
+    "high": 39433.0,
+    "low": 36554.0,
+    "volume": 110913,
     "source": "TradingView",
     "url": "https://www.tradingview.com/symbols/TAIFEX-TXF1!/"
   },
@@ -66,56 +66,56 @@
   },
   "sample": {
     "start": "2026-09-11",
-    "end": "2026-12-10",
+    "end": "2026-12-11",
     "days": 60
   },
   "products": {
     "0050": {
       "symbol": "0050.TW",
-      "latest": 91.1,
+      "latest": 86.8,
       "model": {
         "method": "spread",
-        "alpha": 4.898596,
-        "beta": 0.00222466,
-        "ratio": 0.0023431,
-        "ref_taiex": 38880.12,
-        "ref_etf": 91.1
+        "alpha": 4.704515,
+        "beta": 0.00222888,
+        "ratio": 0.00233598,
+        "ref_taiex": 37157.78,
+        "ref_etf": 86.8
       },
       "scenarios": [
         {
           "label": "-3%",
-          "taiex": 37713.72,
-          "etf": 88.51
+          "taiex": 36043.05,
+          "etf": 84.32
         },
         {
           "label": "-2%",
-          "taiex": 38102.52,
-          "etf": 89.37
+          "taiex": 36414.63,
+          "etf": 85.14
         },
         {
           "label": "-1%",
-          "taiex": 38491.32,
-          "etf": 90.24
+          "taiex": 36786.2,
+          "etf": 85.97
         },
         {
           "label": "基準",
-          "taiex": 38880.12,
-          "etf": 91.1
+          "taiex": 37157.78,
+          "etf": 86.8
         },
         {
           "label": "+1%",
-          "taiex": 39268.92,
-          "etf": 91.96
+          "taiex": 37529.36,
+          "etf": 87.63
         },
         {
           "label": "+2%",
-          "taiex": 39657.72,
-          "etf": 92.83
+          "taiex": 37900.94,
+          "etf": 88.46
         },
         {
           "label": "+3%",
-          "taiex": 40046.52,
-          "etf": 93.69
+          "taiex": 38272.51,
+          "etf": 89.28
         }
       ],
       "history": [
@@ -415,58 +415,58 @@
           "etf": 90.45
         },
         {
-          "date": "2026-12-10",
-          "taiex": 38880.12,
-          "etf": 91.1
+          "date": "2026-12-11",
+          "taiex": 37157.78,
+          "etf": 86.8
         }
       ]
     },
     "0050反": {
       "symbol": "00632R.TW",
-      "latest": 11.27,
+      "latest": 11.85,
       "model": {
         "method": "spread",
-        "alpha": 19.710144,
-        "beta": -0.00021322,
-        "ratio": 0.00028987,
-        "ref_taiex": 38880.12,
-        "ref_etf": 11.27
+        "alpha": 19.774214,
+        "beta": -0.00021459,
+        "ratio": 0.00031891,
+        "ref_taiex": 37157.78,
+        "ref_etf": 11.85
       },
       "scenarios": [
         {
           "label": "-3%",
-          "taiex": 37713.72,
-          "etf": 11.52
+          "taiex": 36043.05,
+          "etf": 12.09
         },
         {
           "label": "-2%",
-          "taiex": 38102.52,
-          "etf": 11.44
+          "taiex": 36414.63,
+          "etf": 12.01
         },
         {
           "label": "-1%",
-          "taiex": 38491.32,
-          "etf": 11.35
+          "taiex": 36786.2,
+          "etf": 11.93
         },
         {
           "label": "基準",
-          "taiex": 38880.12,
-          "etf": 11.27
+          "taiex": 37157.78,
+          "etf": 11.85
         },
         {
           "label": "+1%",
-          "taiex": 39268.92,
-          "etf": 11.19
+          "taiex": 37529.36,
+          "etf": 11.77
         },
         {
           "label": "+2%",
-          "taiex": 39657.72,
-          "etf": 11.1
+          "taiex": 37900.94,
+          "etf": 11.69
         },
         {
           "label": "+3%",
-          "taiex": 40046.52,
-          "etf": 11.02
+          "taiex": 38272.51,
+          "etf": 11.61
         }
       ],
       "history": [
@@ -766,9 +766,9 @@
           "etf": 11.38
         },
         {
-          "date": "2026-12-10",
-          "taiex": 38880.12,
-          "etf": 11.27
+          "date": "2026-12-11",
+          "taiex": 37157.78,
+          "etf": 11.85
         }
       ]
     }
