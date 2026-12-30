@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:03:49.454339+00:00",
+  "updated_at": "2026-12-30T00:33:14.451255+00:00",
   "symbols": {
     "taiex": "TWSE:IX0001",
     "tx": "TAIFEX:TXF1!"
@@ -8,8 +8,8 @@
     "taiex": 38774.44,
     "0050": 88.85,
     "0050反": 11.48,
-    "tx": 38748.0,
-    "basis": -26.44
+    "tx": 38709.0,
+    "basis": -65.44
   },
   "taiex": {
     "symbol": "TWSE:IX0001",
@@ -31,15 +31,15 @@
   "tx": {
     "symbol": "TAIFEX:TXF1!",
     "name": "TAIEX FUTURES",
-    "price": 38748.0,
-    "close": 38748.0,
+    "price": 38709.0,
+    "close": 38709.0,
     "lp": null,
     "change": null,
-    "change_pct": -0.847,
+    "change_pct": -0.9468,
     "open": 39079.0,
     "high": 39303.0,
-    "low": 38697.0,
-    "volume": 21730,
+    "low": 38613.0,
+    "volume": 23648,
     "source": "TradingView",
     "url": "https://www.tradingview.com/symbols/TAIFEX-TXF1!/"
   },
